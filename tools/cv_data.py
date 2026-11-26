@@ -23,7 +23,7 @@ MOVILIDAD = "Disponibilidad para desplazarme a Huelva y Sevilla"
 WEB_PORTFOLIO = "https://jesuusmora.github.io/"
 DRIVE = "https://drive.google.com/drive/folders/1DiKKjuTyknWEhI9XYWcHuupyHsGeM-8U"
 PIXELSBERRY = "https://pixelsberry.com/"
-LINKEDIN = ""  # pendiente: URL del perfil (https://www.linkedin.com/in/...)
+LINKEDIN = "https://www.linkedin.com/in/jesus-mora-5a4742163/"
 
 VARIANTES = {
     "A": {
