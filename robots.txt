@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /tools/
 
-Sitemap: https://jesuusmp-beep.github.io/sitemap.xml
+Sitemap: https://jesuusmora.github.io/sitemap.xml

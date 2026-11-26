@@ -39,7 +39,7 @@ He hecho prácticas en tres televisiones: Canal Luz TV, Teleonuba y PTV Sevilla.
 
 📍 Zalamea la Real (Huelva), con disponibilidad para desplazarme a Huelva y Sevilla. Disponibilidad inmediata (solo tengo clase los jueves).
 
-▶ Portfolio: https://jesuusmp-beep.github.io/
+▶ Portfolio: https://jesuusmora.github.io/
 ✉ jesuusmp@gmail.com
 ```
 
@@ -164,7 +164,7 @@ Técnico de Soporte Informático · Técnico en Sistemas Microinformáticos y Re
 ### "Sobre mí" / Carta de presentación genérica
 ```
 Operador de cámara y editor de vídeo con doble titulación de Técnico Superior (Realización y Producción Audiovisual) y experiencia práctica en tres televisiones: Canal Luz TV, Teleonuba y PTV Sevilla. Grabo en plató y en exteriores, cubro informativos y ruedas de prensa, coloco la microfonía, apoyo en el control de realización y monto las piezas en Adobe Premiere Pro hasta dejarlas listas para emitir o publicar. Además soy Técnico en Sistemas Microinformáticos y Redes, estudio DAM y gestiono mi propia web (pixelsberry.com). Disponibilidad inmediata y para desplazarme a Huelva y Sevilla.
-Portfolio: https://jesuusmp-beep.github.io/
+Portfolio: https://jesuusmora.github.io/
 ```
 
 ### Conocimientos y aptitudes (añádelos uno a uno)
