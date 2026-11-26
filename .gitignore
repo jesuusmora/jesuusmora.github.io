@@ -1,0 +1,11 @@
+# Originales personales: no se publican
+CV-Jesus_Mora_Perez_de_Leon.pdf
+foto.jpg
+
+# Entorno local
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+~$*.docx
