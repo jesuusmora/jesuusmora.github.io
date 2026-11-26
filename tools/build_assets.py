@@ -58,7 +58,7 @@ def main():
     d.text((70, 200), "Jesús Mora", font=f_name, fill=TEXT)
     d.text((70, 268), "Pérez de León", font=f_name, fill=TEXT)
     d.rectangle((72, 362, 152, 368), fill=ACCENT)
-    d.text((70, 392), "Del plató al código.", font=f_tag, fill=ACCENT)
+    d.text((70, 392), "De la edición al código.", font=f_tag, fill=ACCENT)
     d.text((70, 452), "Operador de cámara · Editor de vídeo", font=f_role, fill=MUTED)
     d.text((70, 490), "Sistemas, redes y desarrollo", font=f_role, fill=MUTED)
     # esquinas de visor

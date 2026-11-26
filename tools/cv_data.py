@@ -5,13 +5,14 @@ no salen en ningún archivo generado. Ponlos en True solo si los dominas de verd
 """
 
 CONFIRMAR = {
-    "premiere_tv": False,       # ¿Editabas con Premiere Pro en las televisiones?
-    "smr_incidencias": False,   # Prácticas SMR: ¿resolviste incidencias hw/sw?
-    "smr_so": False,            # Prácticas SMR: ¿instalaste Windows / Linux?
-    "tcpip": False,             # ¿Dominas TCP/IP (IP, máscara, DHCP, DNS)?
-    "html_css": False,          # ¿Sabes HTML/CSS?
-    "git": False,               # ¿Sabes Git?
-    "search_console": False,    # ¿Usas Google Search Console en pixelsberry?
+    # Respuestas de Jesús (26/11/2026). Editor por televisión: PTV Sevilla -> Premiere Pro,
+    # Teleonuba -> DaVinci Resolve, Canal Luz TV -> Final Cut Pro (va directo en las viñetas).
+    "smr_incidencias": True,    # Prácticas SMR: resolvió incidencias hw/sw
+    "smr_so": True,             # Prácticas SMR: instaló Windows y Linux
+    "tcpip": True,              # TCP/IP (visto en el ciclo de SMR)
+    "html_css": True,           # HTML/CSS
+    "git": False,               # "Poco o nada" -> no se pone
+    "search_console": True,     # Google Search Console (pixelsberry)
 }
 
 NOMBRE = "Jesús Mora Pérez de León"
@@ -36,7 +37,7 @@ VARIANTES = {
             "y en Producción de Proyectos Audiovisuales y Espectáculos, y experiencia práctica en tres "
             "televisiones: Canal Luz TV, Teleonuba y PTV Sevilla. Grabo en plató y en exteriores, cubro "
             "informativos y ruedas de prensa, y me encargo de todo el proceso: cámara, microfonía, control "
-            "de realización y montaje en Adobe Premiere Pro, hasta dejar la pieza lista para emitir o "
+            "de realización y montaje en Adobe Premiere Pro, DaVinci Resolve o Final Cut Pro, hasta dejar la pieza lista para emitir o "
             "publicar. Perfil versátil: también tengo base en sistemas y redes, estudio DAM y trabajo con IA generativa."
         ),
         "orden_competencias": ["edicion", "camara", "diseno", "ia", "sistemas", "desarrollo"],
@@ -65,16 +66,15 @@ def c(key, text):
 
 
 def experiencia(variante):
-    premiere = c("premiere_tv", " con Adobe Premiere Pro")
     exp = [
         {
             "cargo": "Técnico de Cámara y Edición (Prácticas FCT de Realización)",
             "empresa": "Canal Luz TV", "ciudad": "Palos de la Frontera (Huelva)",
             "fechas": "Curso 2024-2025 (4 meses)",
-            "tags": ["Cámara en plató", "Exteriores / ENG", "Control de realización", "Microfonía", "Montaje y edición"],
+            "tags": ["Cámara en plató", "Exteriores / ENG", "Control de realización", "Microfonía", "Final Cut Pro"],
             "vinetas": [
                 "Operé la cámara en plató y en exteriores en ruedas de prensa y convocatorias institucionales de los ayuntamientos de la zona.",
-                f"Grabé noticias y monté y edité las piezas{premiere} para su emisión en la cadena.",
+                "Grabé noticias y monté y edité las piezas con Final Cut Pro para su emisión en la cadena.",
                 "Asistí en el control de realización durante grabaciones y emisiones en plató.",
                 "Coloqué la microfonía de los invitados y preparé técnicamente el plató.",
             ],
@@ -83,10 +83,10 @@ def experiencia(variante):
             "cargo": "Técnico de Cámara y Edición (Prácticas FCT de Realización)",
             "empresa": "Teleonuba", "ciudad": "Huelva",
             "fechas": "Curso 2023-2024 (2 meses)",
-            "tags": ["Cámara en plató", "Ruedas de prensa", "Control de realización", "Microfonía", "Edición de vídeo"],
+            "tags": ["Cámara en plató", "Ruedas de prensa", "Control de realización", "Microfonía", "DaVinci Resolve"],
             "vinetas": [
                 "Operé la cámara en plató y cubrí ruedas de prensa y actos municipales.",
-                f"Grabé noticias y monté y edité los vídeos{premiere} para su emisión.",
+                "Grabé noticias y monté y edité los vídeos con DaVinci Resolve para su emisión.",
                 "Asistí en el control de realización.",
                 "Coloqué la microfonía de los invitados en plató.",
             ],
@@ -95,10 +95,10 @@ def experiencia(variante):
             "cargo": "Técnico Audiovisual de Producción y Cámara (Prácticas FCT de Producción)",
             "empresa": "PTV Sevilla", "ciudad": "Sevilla",
             "fechas": "Curso 2022-2023 (4 meses)",
-            "tags": ["Producción", "Operador de cámara", "Informativos", "Microfonía", "Montaje"],
+            "tags": ["Producción", "Operador de cámara", "Informativos", "Microfonía", "Premiere Pro"],
             "vinetas": [
                 "Cubrí ruedas de prensa y convocatorias de los ayuntamientos de la zona.",
-                f"Grabé noticias como operador de cámara y monté y edité{premiere} las piezas que emitió la cadena.",
+                "Grabé noticias como operador de cámara y monté y edité con Adobe Premiere Pro las piezas que emitió la cadena.",
                 "Grabé en plató, coloqué la microfonía de los invitados y apoyé en el control de realización.",
             ],
         },
@@ -143,9 +143,10 @@ def competencias():
     gsc = c("search_console", ", Google Search Console")
     return {
         "edicion": ("Edición y postproducción",
-                    "Adobe Premiere Pro (nivel avanzado), montaje de vídeo, edición de vídeo, postproducción, "
-                    "Adobe After Effects (animación, efectos visuales y motion graphics), DaVinci Resolve "
-                    "(edición, etalonaje y corrección de color), CapCut (contenido para redes sociales: Reels, TikTok y YouTube)"),
+                    "Adobe Premiere Pro (nivel avanzado), DaVinci Resolve (edición, etalonaje y corrección de color), "
+                    "Final Cut Pro, montaje de vídeo, edición de vídeo, postproducción, "
+                    "Adobe After Effects (animación, efectos visuales y motion graphics), "
+                    "CapCut (contenido para redes sociales: Reels, TikTok y YouTube)"),
         "camara": ("Cámara y realización",
                    "Operador de cámara, cámara ENG, grabación en plató y exteriores, informativos, ruedas de prensa "
                    "y actos institucionales, apoyo en el control de realización, microfonía y captación de sonido, "

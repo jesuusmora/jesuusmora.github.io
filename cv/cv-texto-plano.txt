@@ -11,24 +11,24 @@ Web personal: https://pixelsberry.com/
 LinkedIn: https://www.linkedin.com/in/jesus-mora-5a4742163/
 
 PERFIL PROFESIONAL
-Operador de cámara y editor de vídeo con doble titulación de Técnico Superior en Realización y en Producción de Proyectos Audiovisuales y Espectáculos, y experiencia práctica en tres televisiones: Canal Luz TV, Teleonuba y PTV Sevilla. Grabo en plató y en exteriores, cubro informativos y ruedas de prensa, y me encargo de todo el proceso: cámara, microfonía, control de realización y montaje en Adobe Premiere Pro, hasta dejar la pieza lista para emitir o publicar. Perfil versátil: también tengo base en sistemas y redes, estudio DAM y trabajo con IA generativa.
+Operador de cámara y editor de vídeo con doble titulación de Técnico Superior en Realización y en Producción de Proyectos Audiovisuales y Espectáculos, y experiencia práctica en tres televisiones: Canal Luz TV, Teleonuba y PTV Sevilla. Grabo en plató y en exteriores, cubro informativos y ruedas de prensa, y me encargo de todo el proceso: cámara, microfonía, control de realización y montaje en Adobe Premiere Pro, DaVinci Resolve o Final Cut Pro, hasta dejar la pieza lista para emitir o publicar. Perfil versátil: también tengo base en sistemas y redes, estudio DAM y trabajo con IA generativa.
 
 EXPERIENCIA
 Técnico de Cámara y Edición (Prácticas FCT de Realización) · Canal Luz TV · Palos de la Frontera (Huelva) · Curso 2024-2025 (4 meses)
 - Operé la cámara en plató y en exteriores en ruedas de prensa y convocatorias institucionales de los ayuntamientos de la zona.
-- Grabé noticias y monté y edité las piezas para su emisión en la cadena.
+- Grabé noticias y monté y edité las piezas con Final Cut Pro para su emisión en la cadena.
 - Asistí en el control de realización durante grabaciones y emisiones en plató.
 - Coloqué la microfonía de los invitados y preparé técnicamente el plató.
 
 Técnico de Cámara y Edición (Prácticas FCT de Realización) · Teleonuba · Huelva · Curso 2023-2024 (2 meses)
 - Operé la cámara en plató y cubrí ruedas de prensa y actos municipales.
-- Grabé noticias y monté y edité los vídeos para su emisión.
+- Grabé noticias y monté y edité los vídeos con DaVinci Resolve para su emisión.
 - Asistí en el control de realización.
 - Coloqué la microfonía de los invitados en plató.
 
 Técnico Audiovisual de Producción y Cámara (Prácticas FCT de Producción) · PTV Sevilla · Sevilla · Curso 2022-2023 (4 meses)
 - Cubrí ruedas de prensa y convocatorias de los ayuntamientos de la zona.
-- Grabé noticias como operador de cámara y monté y edité las piezas que emitió la cadena.
+- Grabé noticias como operador de cámara y monté y edité con Adobe Premiere Pro las piezas que emitió la cadena.
 - Grabé en plató, coloqué la microfonía de los invitados y apoyé en el control de realización.
 
 Técnico de Soporte Informático (Prácticas FCT de SMR) · IES Nuevo Milenio · Zalamea la Real (Huelva) · Curso 2020-2021 (4 meses)
@@ -43,12 +43,12 @@ Técnico Superior en Producción de Audiovisuales y Espectáculos · IES Néstor
 Técnico en Sistemas Microinformáticos y Redes (Grado Medio) · IES Diego Angulo · Valverde del Camino (Huelva) · 2019 – 2021
 
 COMPETENCIAS TÉCNICAS
-Edición y postproducción: Adobe Premiere Pro (nivel avanzado), montaje de vídeo, edición de vídeo, postproducción, Adobe After Effects (animación, efectos visuales y motion graphics), DaVinci Resolve (edición, etalonaje y corrección de color), CapCut (contenido para redes sociales: Reels, TikTok y YouTube)
+Edición y postproducción: Adobe Premiere Pro (nivel avanzado), DaVinci Resolve (edición, etalonaje y corrección de color), Final Cut Pro, montaje de vídeo, edición de vídeo, postproducción, Adobe After Effects (animación, efectos visuales y motion graphics), CapCut (contenido para redes sociales: Reels, TikTok y YouTube)
 Cámara y realización: Operador de cámara, cámara ENG, grabación en plató y exteriores, informativos, ruedas de prensa y actos institucionales, apoyo en el control de realización, microfonía y captación de sonido, planificación y producción audiovisual, fotografía
 Diseño: Adobe Photoshop (retoque fotográfico), Adobe Illustrator (diseño gráfico), Adobe Creative Cloud
-IA y herramientas digitales: IA generativa (Claude Code, Gemini, Google Flow), SEO y posicionamiento en Google, gestión de dominio y hosting, ofimática (documentos, hojas de cálculo y presentaciones)
-Sistemas y redes: Soporte técnico, soporte a usuarios y helpdesk, diagnóstico de hardware y software, resolución de incidencias, montaje y reparación de equipos y periféricos, mantenimiento preventivo y correctivo, instalación de sistemas operativos Windows y Linux, redes LAN (cableado, routers, switches y Wi-Fi), copias de seguridad
-Desarrollo (en formación): Java, SQL y bases de datos, desarrollo de aplicaciones multiplataforma (DAM)
+IA y herramientas digitales: IA generativa (Claude Code, Gemini, Google Flow), SEO y posicionamiento en Google, Google Search Console, gestión de dominio y hosting, ofimática (documentos, hojas de cálculo y presentaciones)
+Sistemas y redes: Soporte técnico, soporte a usuarios y helpdesk, diagnóstico de hardware y software, resolución de incidencias, montaje y reparación de equipos y periféricos, mantenimiento preventivo y correctivo, instalación de sistemas operativos Windows y Linux, redes LAN (cableado, routers, switches y Wi-Fi), TCP/IP, copias de seguridad
+Desarrollo (en formación): Java, SQL y bases de datos, desarrollo de aplicaciones multiplataforma (DAM), HTML/CSS
 
 PROYECTOS
 pixelsberry.com: web de herramientas online gratuitas · Proyecto personal · Actualidad
@@ -87,25 +87,27 @@ Técnico de soporte informático y sistemas, Técnico en Sistemas Microinformát
 EXPERIENCIA
 Técnico de Cámara y Edición (Prácticas FCT de Realización) · Canal Luz TV · Palos de la Frontera (Huelva) · Curso 2024-2025 (4 meses)
 - Operé la cámara en plató y en exteriores en ruedas de prensa y convocatorias institucionales de los ayuntamientos de la zona.
-- Grabé noticias y monté y edité las piezas para su emisión en la cadena.
+- Grabé noticias y monté y edité las piezas con Final Cut Pro para su emisión en la cadena.
 - Asistí en el control de realización durante grabaciones y emisiones en plató.
 - Coloqué la microfonía de los invitados y preparé técnicamente el plató.
 
 Técnico de Cámara y Edición (Prácticas FCT de Realización) · Teleonuba · Huelva · Curso 2023-2024 (2 meses)
 - Operé la cámara en plató y cubrí ruedas de prensa y actos municipales.
-- Grabé noticias y monté y edité los vídeos para su emisión.
+- Grabé noticias y monté y edité los vídeos con DaVinci Resolve para su emisión.
 - Asistí en el control de realización.
 - Coloqué la microfonía de los invitados en plató.
 
 Técnico Audiovisual de Producción y Cámara (Prácticas FCT de Producción) · PTV Sevilla · Sevilla · Curso 2022-2023 (4 meses)
 - Cubrí ruedas de prensa y convocatorias de los ayuntamientos de la zona.
-- Grabé noticias como operador de cámara y monté y edité las piezas que emitió la cadena.
+- Grabé noticias como operador de cámara y monté y edité con Adobe Premiere Pro las piezas que emitió la cadena.
 - Grabé en plató, coloqué la microfonía de los invitados y apoyé en el control de realización.
 
 Técnico de Soporte Informático (Prácticas FCT de SMR) · IES Nuevo Milenio · Zalamea la Real (Huelva) · Curso 2020-2021 (4 meses)
 - Realicé el mantenimiento de los equipos informáticos del centro.
 - Di soporte técnico a los usuarios del centro.
 - Colaboré en la gestión de la red del centro.
+- Diagnostiqué y resolví incidencias de hardware y software.
+- Instalé y configuré sistemas operativos Windows y Linux.
 
 FORMACIÓN
 Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM), en curso · MEDAC · Sevilla · 2026 – Actualidad
@@ -114,10 +116,10 @@ Técnico Superior en Producción de Audiovisuales y Espectáculos · IES Néstor
 Técnico en Sistemas Microinformáticos y Redes (Grado Medio) · IES Diego Angulo · Valverde del Camino (Huelva) · 2019 – 2021
 
 COMPETENCIAS TÉCNICAS
-Sistemas y redes: Soporte técnico, soporte a usuarios y helpdesk, diagnóstico de hardware y software, resolución de incidencias, montaje y reparación de equipos y periféricos, mantenimiento preventivo y correctivo, instalación de sistemas operativos Windows y Linux, redes LAN (cableado, routers, switches y Wi-Fi), copias de seguridad
-Desarrollo (en formación): Java, SQL y bases de datos, desarrollo de aplicaciones multiplataforma (DAM)
-IA y herramientas digitales: IA generativa (Claude Code, Gemini, Google Flow), SEO y posicionamiento en Google, gestión de dominio y hosting, ofimática (documentos, hojas de cálculo y presentaciones)
-Edición y postproducción: Adobe Premiere Pro (nivel avanzado), montaje de vídeo, edición de vídeo, postproducción, Adobe After Effects (animación, efectos visuales y motion graphics), DaVinci Resolve (edición, etalonaje y corrección de color), CapCut (contenido para redes sociales: Reels, TikTok y YouTube)
+Sistemas y redes: Soporte técnico, soporte a usuarios y helpdesk, diagnóstico de hardware y software, resolución de incidencias, montaje y reparación de equipos y periféricos, mantenimiento preventivo y correctivo, instalación de sistemas operativos Windows y Linux, redes LAN (cableado, routers, switches y Wi-Fi), TCP/IP, copias de seguridad
+Desarrollo (en formación): Java, SQL y bases de datos, desarrollo de aplicaciones multiplataforma (DAM), HTML/CSS
+IA y herramientas digitales: IA generativa (Claude Code, Gemini, Google Flow), SEO y posicionamiento en Google, Google Search Console, gestión de dominio y hosting, ofimática (documentos, hojas de cálculo y presentaciones)
+Edición y postproducción: Adobe Premiere Pro (nivel avanzado), DaVinci Resolve (edición, etalonaje y corrección de color), Final Cut Pro, montaje de vídeo, edición de vídeo, postproducción, Adobe After Effects (animación, efectos visuales y motion graphics), CapCut (contenido para redes sociales: Reels, TikTok y YouTube)
 Cámara y realización: Operador de cámara, cámara ENG, grabación en plató y exteriores, informativos, ruedas de prensa y actos institucionales, apoyo en el control de realización, microfonía y captación de sonido, planificación y producción audiovisual, fotografía
 Diseño: Adobe Photoshop (retoque fotográfico), Adobe Illustrator (diseño gráfico), Adobe Creative Cloud
 

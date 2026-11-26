@@ -1,6 +1,6 @@
 # Textos para LinkedIn e InfoJobs
 
-> Todo sale de tu CV original. No he incluido nada de lo marcado `[CONFIRMAR]` (TCP/IP, Git, HTML/CSS, Google Search Console…). Si confirmas alguno, añádelo a las aptitudes.
+> Todo sale de tu CV original y de lo que me confirmaste el 26/11/2026: Final Cut Pro, DaVinci Resolve y Premiere Pro en las televisiones, incidencias e instalación de sistemas operativos en las prácticas de SMR, TCP/IP, HTML/CSS y Google Search Console. Git no aparece porque dijiste "poco o nada".
 
 ---
 
@@ -9,9 +9,9 @@
 ### Titular (máx. 220 caracteres)
 
 ```
-Operador de Cámara y Editor de Vídeo | Técnico Superior en Realización y Producción Audiovisual | Adobe Premiere Pro · DaVinci Resolve | Técnico en Sistemas y Redes | Estudiante de DAM
+Operador de Cámara y Editor de Vídeo | Técnico Superior en Realización y Producción Audiovisual | Premiere Pro · DaVinci Resolve · Final Cut Pro | Técnico en Sistemas y Redes | Estudiante de DAM
 ```
-(184 caracteres)
+(194 caracteres)
 
 Alternativa para cuando busques más en IT:
 ```
@@ -28,14 +28,14 @@ He hecho prácticas en tres televisiones: Canal Luz TV, Teleonuba y PTV Sevilla.
 
 🎥 Lo que mejor hago
 • Operación de cámara en plató y en exteriores (informativos, ruedas de prensa, eventos)
-• Montaje y edición de vídeo con Adobe Premiere Pro, desde la grabación hasta la pieza lista para emitir o publicar
-• After Effects, DaVinci Resolve (edición y etalonaje), Photoshop, Illustrator y CapCut para contenido en redes sociales
+• Montaje y edición de vídeo con Adobe Premiere Pro, DaVinci Resolve (también etalonaje) y Final Cut Pro, desde la grabación hasta la pieza lista para emitir o publicar
+• After Effects, Photoshop, Illustrator y CapCut para contenido en redes sociales
 
 💻 Además
-• Técnico en Sistemas Microinformáticos y Redes: montaje y reparación de equipos, Windows y Linux, redes locales, soporte técnico a usuarios y copias de seguridad
-• Ahora estudio el Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) en MEDAC: Java y bases de datos SQL
+• Técnico en Sistemas Microinformáticos y Redes: montaje y reparación de equipos, resolución de incidencias, instalación de Windows y Linux, redes locales (TCP/IP), soporte técnico a usuarios y copias de seguridad
+• Ahora estudio el Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) en MEDAC: Java, bases de datos SQL, HTML y CSS
 • Uso a diario herramientas de IA generativa (Claude Code, Gemini, Google Flow)
-• He creado y gestiono mi propia web, pixelsberry.com, con herramientas online gratuitas para usuarios de PC y creadores de vídeo y fotografía: diseño, dominio, hosting, SEO y redes sociales
+• He creado y gestiono mi propia web, pixelsberry.com, con herramientas online gratuitas para usuarios de PC y creadores de vídeo y fotografía: diseño, dominio, hosting, SEO (Google Search Console) y redes sociales
 
 📍 Zalamea la Real (Huelva), con disponibilidad para desplazarme a Huelva y Sevilla. Disponibilidad inmediata (solo tengo clase los jueves).
 
@@ -54,47 +54,47 @@ He hecho prácticas en tres televisiones: Canal Luz TV, Teleonuba y PTV Sevilla.
 7. Realización audiovisual
 8. Grabación en plató
 9. Cámara ENG
-10. Informativos
-11. Televisión
-12. Control de realización
-13. Microfonía
-14. Captación de sonido
-15. DaVinci Resolve
+10. DaVinci Resolve
+11. Final Cut Pro
+12. Informativos
+13. Control de realización
+14. Microfonía
+15. Captación de sonido
 16. Etalonaje
-17. Corrección de color
-18. Adobe After Effects
-19. Motion graphics
-20. Efectos visuales
-21. Adobe Photoshop
-22. Retoque fotográfico
-23. Adobe Illustrator
-24. Diseño gráfico
-25. Adobe Creative Cloud
-26. CapCut
-27. Contenido para redes sociales
-28. Fotografía
-29. IA generativa
-30. Google Flow
-31. Gemini
-32. Claude Code
-33. Soporte técnico
-34. Soporte a usuarios
-35. Helpdesk
-36. Resolución de incidencias
-37. Mantenimiento de equipos informáticos
-38. Montaje y reparación de equipos
-39. Hardware
-40. Windows
-41. Linux
-42. Redes LAN
-43. Copias de seguridad
-44. Java
-45. SQL
-46. Bases de datos
-47. SEO
-48. Trabajo en equipo
-49. Resolución de problemas
-50. Capacidad de aprendizaje
+17. Adobe After Effects
+18. Motion graphics
+19. Adobe Photoshop
+20. Retoque fotográfico
+21. Adobe Illustrator
+22. Diseño gráfico
+23. CapCut
+24. Contenido para redes sociales
+25. Fotografía
+26. IA generativa
+27. Google Flow
+28. Gemini
+29. Claude Code
+30. Soporte técnico
+31. Soporte a usuarios
+32. Helpdesk
+33. Resolución de incidencias
+34. Mantenimiento de equipos informáticos
+35. Montaje y reparación de equipos
+36. Hardware
+37. Windows
+38. Linux
+39. Instalación de sistemas operativos
+40. Redes LAN
+41. TCP/IP
+42. Copias de seguridad
+43. Java
+44. SQL
+45. Bases de datos
+46. HTML
+47. CSS
+48. SEO
+49. Google Search Console
+50. Trabajo en equipo
 
 LinkedIn deja **destacar 5 aptitudes** en tu perfil. Te recomiendo: Operación de cámara, Edición de vídeo, Adobe Premiere Pro, Producción audiovisual y Soporte técnico.
 
@@ -106,7 +106,7 @@ Para cada puesto, en "Tipo de empleo" elige **Prácticas**.
 ```
 Prácticas FCT del Técnico Superior en Realización de Proyectos Audiovisuales.
 • Operé la cámara en plató y en exteriores en ruedas de prensa y convocatorias institucionales de los ayuntamientos de la zona.
-• Grabé noticias y monté y edité las piezas para su emisión en la cadena.
+• Grabé noticias y monté y edité las piezas con Final Cut Pro para su emisión en la cadena.
 • Asistí en el control de realización durante grabaciones y emisiones en plató.
 • Coloqué la microfonía de los invitados y preparé técnicamente el plató.
 ```
@@ -115,7 +115,7 @@ Prácticas FCT del Técnico Superior en Realización de Proyectos Audiovisuales.
 ```
 Prácticas FCT del Técnico Superior en Realización de Proyectos Audiovisuales.
 • Operé la cámara en plató y cubrí ruedas de prensa y actos municipales.
-• Grabé noticias y monté y edité los vídeos para su emisión.
+• Grabé noticias y monté y edité los vídeos con DaVinci Resolve para su emisión.
 • Asistí en el control de realización y coloqué la microfonía de los invitados en plató.
 ```
 
@@ -123,7 +123,7 @@ Prácticas FCT del Técnico Superior en Realización de Proyectos Audiovisuales.
 ```
 Prácticas FCT del Técnico Superior en Producción de Audiovisuales y Espectáculos.
 • Cubrí ruedas de prensa y convocatorias de los ayuntamientos de la zona.
-• Grabé noticias como operador de cámara y monté y edité las piezas que emitió la cadena.
+• Grabé noticias como operador de cámara y monté y edité con Adobe Premiere Pro las piezas que emitió la cadena.
 • Grabé en plató, coloqué la microfonía de los invitados y apoyé en el control de realización.
 ```
 
@@ -133,6 +133,8 @@ Prácticas FCT del Técnico en Sistemas Microinformáticos y Redes.
 • Realicé el mantenimiento de los equipos informáticos del centro.
 • Di soporte técnico a los usuarios del centro.
 • Colaboré en la gestión de la red del centro.
+• Diagnostiqué y resolví incidencias de hardware y software.
+• Instalé y configuré sistemas operativos Windows y Linux.
 ```
 
 **Creador y gestor web** · pixelsberry.com · Autónomo / proyecto propio · Actualidad
@@ -145,7 +147,7 @@ https://pixelsberry.com/
 
 ### Consejos rápidos
 - Activa **"Open to Work"** y añade estos cargos: Operador de cámara, Editor de vídeo, Técnico audiovisual, Ayudante de realización, Técnico de soporte informático. Ubicaciones: Huelva y Sevilla.
-- Personaliza tu URL: **Yo → Ver perfil → Editar perfil público y URL**, por ejemplo `linkedin.com/in/jesus-mora-perez-de-leon`. Después pásamela y la añado al CV y a la web.
+- Personaliza tu URL (opcional): ahora es `linkedin.com/in/jesus-mora-5a4742163`. En **Yo → Ver perfil → Editar perfil público y URL** puedes cambiarla, por ejemplo a `linkedin.com/in/jesus-mora-perez-de-leon`. Si la cambias, avísame para actualizar el CV y la web.
 - En **Destacados**, añade el enlace a tu portfolio web y a pixelsberry.com.
 
 ---
@@ -163,12 +165,12 @@ Técnico de Soporte Informático · Técnico en Sistemas Microinformáticos y Re
 
 ### "Sobre mí" / Carta de presentación genérica
 ```
-Operador de cámara y editor de vídeo con doble titulación de Técnico Superior (Realización y Producción Audiovisual) y experiencia práctica en tres televisiones: Canal Luz TV, Teleonuba y PTV Sevilla. Grabo en plató y en exteriores, cubro informativos y ruedas de prensa, coloco la microfonía, apoyo en el control de realización y monto las piezas en Adobe Premiere Pro hasta dejarlas listas para emitir o publicar. Además soy Técnico en Sistemas Microinformáticos y Redes, estudio DAM y gestiono mi propia web (pixelsberry.com). Disponibilidad inmediata y para desplazarme a Huelva y Sevilla.
+Operador de cámara y editor de vídeo con doble titulación de Técnico Superior (Realización y Producción Audiovisual) y experiencia práctica en tres televisiones: Canal Luz TV, Teleonuba y PTV Sevilla. Grabo en plató y en exteriores, cubro informativos y ruedas de prensa, coloco la microfonía, apoyo en el control de realización y monto las piezas en Adobe Premiere Pro, DaVinci Resolve o Final Cut Pro hasta dejarlas listas para emitir o publicar. Además soy Técnico en Sistemas Microinformáticos y Redes, estudio DAM y gestiono mi propia web (pixelsberry.com). Disponibilidad inmediata y para desplazarme a Huelva y Sevilla.
 Portfolio: https://jesuusmora.github.io/
 ```
 
 ### Conocimientos y aptitudes (añádelos uno a uno)
-Adobe Premiere Pro · Edición de vídeo · Montaje de vídeo · Operador de cámara · Cámara ENG · Postproducción · Producción audiovisual · Realización · Control de realización · Microfonía · DaVinci Resolve · Etalonaje · Adobe After Effects · Motion graphics · Adobe Photoshop · Adobe Illustrator · CapCut · Fotografía · IA generativa · Soporte técnico · Helpdesk · Mantenimiento de equipos informáticos · Windows · Linux · Redes LAN · Copias de seguridad · Java · SQL · SEO · Trabajo en equipo
+Adobe Premiere Pro · Edición de vídeo · Montaje de vídeo · Operador de cámara · Cámara ENG · Postproducción · Producción audiovisual · Realización · Control de realización · Microfonía · DaVinci Resolve · Final Cut Pro · Etalonaje · Adobe After Effects · Motion graphics · Adobe Photoshop · Adobe Illustrator · CapCut · Fotografía · IA generativa · Soporte técnico · Helpdesk · Resolución de incidencias · Mantenimiento de equipos informáticos · Windows · Linux · Redes LAN · TCP/IP · Copias de seguridad · Java · SQL · HTML/CSS · SEO · Trabajo en equipo
 
 ### Experiencia (campos de InfoJobs)
 Copia las mismas descripciones de la sección de LinkedIn de arriba. En cada puesto:
