@@ -34,6 +34,7 @@ KW_A = {
     "Adobe Premiere Pro": r"adobe premiere pro",
     "Adobe After Effects": r"adobe after effects",
     "DaVinci Resolve": r"davinci resolve",
+    "Final Cut Pro (añadida)": r"final cut pro",
     "etalonaje / corrección de color": r"etalonaje|corrección de color",
     "motion graphics": r"motion graphics",
     "Adobe Photoshop": r"adobe photoshop",
@@ -71,16 +72,16 @@ KW_B = {
     "routers": r"routers",
     "switches": r"switches",
     "Wi-Fi": r"wi-?fi",
-    "TCP/IP [CONFIRMAR]": r"tcp/ip",
+    "TCP/IP": r"tcp/ip",
     "copias de seguridad": r"copias de seguridad",
     "Java": r"\bjava\b",
     "SQL": r"\bsql\b",
     "bases de datos": r"bases de datos",
     "desarrollo de aplicaciones multiplataforma": r"desarrollo de aplicaciones multiplataforma",
-    "Git [CONFIRMAR]": r"\bgit\b",
-    "HTML/CSS [CONFIRMAR]": r"html/css",
+    "Git (descartado: poco o nada)": r"\bgit\b",
+    "HTML/CSS": r"html/css",
     "SEO": r"\bseo\b",
-    "Google Search Console [CONFIRMAR]": r"search console",
+    "Google Search Console": r"search console",
     "Claude Code": r"claude code",
     "Gemini": r"gemini",
     "IA generativa": r"ia generativa",
@@ -163,13 +164,13 @@ def main():
             for v in ("Audiovisual", "IT"):
                 ok = re.search(rx, results[v]["text"]) is not None
                 cnt[v] += ok
-                cells.append("✅ sí" if ok else ("⏸ pendiente" if "CONFIRMAR" in name else "❌ no"))
+                cells.append("✅ sí" if ok else ("⏸ descartado" if "descartado" in name else "❌ no"))
             rows.append(f"| {name} | {cells[0]} | {cells[1]} |")
         rows.append(f"| **Total** | **{cnt['Audiovisual']}/{len(kws)}** | **{cnt['IT']}/{len(kws)}** |")
         return rows + [""], cnt
 
     L += ["## 3. Palabras clave", "",
-          "⏸ = término marcado `[CONFIRMAR]`. No sale en el CV hasta que lo confirmes en `tools/cv_data.py`.", ""]
+          "⏸ = descartado a propósito (Git: \"poco o nada\"). Todo lo demás de [CONFIRMAR] está confirmado y aparece.", ""]
     summary = []
     for title, kws in (("Lista A · Audiovisual", KW_A), ("Lista B · IT / soporte técnico", KW_B), ("Comunes", KW_COMUNES)):
         rows, cnt = table(title, kws)
@@ -182,7 +183,7 @@ def main():
     L += ["## 4. Titulares de LinkedIn", ""] + [f"- {len(h)} caracteres (máx. 220): {'✅' if len(h) <= 220 else '❌'}" for h in heads] + [""]
 
     pend = [k for k, val in D.CONFIRMAR.items() if not val]
-    L += ["## 5. Pendiente `[CONFIRMAR]`", "", *[f"- `{k}`" for k in pend], ""]
+    L += ["## 5. Términos en `False` en CONFIRMAR (no aparecen)", "", *[f"- `{k}`" for k in pend], ""]
 
     (CV / "verificacion.md").write_text("\n".join(L), encoding="utf-8")
     for k, r in results.items():

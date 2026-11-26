@@ -26,7 +26,7 @@ Jesús Mora Pérez de León Operador de Cámara y Editor de Vídeo · Técnico S
 
 ## 3. Palabras clave
 
-⏸ = término marcado `[CONFIRMAR]`. No sale en el CV hasta que lo confirmes en `tools/cv_data.py`.
+⏸ = descartado a propósito (Git: "poco o nada"). Todo lo demás de [CONFIRMAR] está confirmado y aparece.
 
 ### Lista A · Audiovisual
 
@@ -41,6 +41,7 @@ Jesús Mora Pérez de León Operador de Cámara y Editor de Vídeo · Técnico S
 | Adobe Premiere Pro | ✅ sí | ✅ sí |
 | Adobe After Effects | ✅ sí | ✅ sí |
 | DaVinci Resolve | ✅ sí | ✅ sí |
+| Final Cut Pro (añadida) | ✅ sí | ✅ sí |
 | etalonaje / corrección de color | ✅ sí | ✅ sí |
 | motion graphics | ✅ sí | ✅ sí |
 | Adobe Photoshop | ✅ sí | ✅ sí |
@@ -61,7 +62,7 @@ Jesús Mora Pérez de León Operador de Cámara y Editor de Vídeo · Técnico S
 | fotografía | ✅ sí | ✅ sí |
 | retoque fotográfico | ✅ sí | ✅ sí |
 | IA generativa | ✅ sí | ✅ sí |
-| **Total** | **29/29** | **29/29** |
+| **Total** | **30/30** | **30/30** |
 
 ### Lista B · IT / soporte técnico
 
@@ -82,20 +83,20 @@ Jesús Mora Pérez de León Operador de Cámara y Editor de Vídeo · Técnico S
 | routers | ✅ sí | ✅ sí |
 | switches | ✅ sí | ✅ sí |
 | Wi-Fi | ✅ sí | ✅ sí |
-| TCP/IP [CONFIRMAR] | ⏸ pendiente | ⏸ pendiente |
+| TCP/IP | ✅ sí | ✅ sí |
 | copias de seguridad | ✅ sí | ✅ sí |
 | Java | ✅ sí | ✅ sí |
 | SQL | ✅ sí | ✅ sí |
 | bases de datos | ✅ sí | ✅ sí |
 | desarrollo de aplicaciones multiplataforma | ✅ sí | ✅ sí |
-| Git [CONFIRMAR] | ⏸ pendiente | ⏸ pendiente |
-| HTML/CSS [CONFIRMAR] | ⏸ pendiente | ⏸ pendiente |
+| Git (descartado: poco o nada) | ⏸ descartado | ⏸ descartado |
+| HTML/CSS | ✅ sí | ✅ sí |
 | SEO | ✅ sí | ✅ sí |
-| Google Search Console [CONFIRMAR] | ⏸ pendiente | ⏸ pendiente |
+| Google Search Console | ✅ sí | ✅ sí |
 | Claude Code | ✅ sí | ✅ sí |
 | Gemini | ✅ sí | ✅ sí |
 | IA generativa | ✅ sí | ✅ sí |
-| **Total** | **24/28** | **24/28** |
+| **Total** | **27/28** | **27/28** |
 
 ### Comunes
 
@@ -110,15 +111,9 @@ Jesús Mora Pérez de León Operador de Cámara y Editor de Vídeo · Técnico S
 
 ## 4. Titulares de LinkedIn
 
-- 184 caracteres (máx. 220): ✅
+- 194 caracteres (máx. 220): ✅
 - 179 caracteres (máx. 220): ✅
 
-## 5. Pendiente `[CONFIRMAR]`
+## 5. Términos en `False` en CONFIRMAR (no aparecen)
 
-- `premiere_tv`
-- `smr_incidencias`
-- `smr_so`
-- `tcpip`
-- `html_css`
 - `git`
-- `search_console`

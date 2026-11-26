@@ -1,7 +1,7 @@
 # CV maestro — Jesús Mora Pérez de León
 
-> Borrador para aprobación. Fuente única: `CV-Jesus_Mora_Perez_de_Leon.pdf`.
-> `[CONFIRMAR]` = término útil que no aparece en tu CV original; se queda solo si me dices que sí.
+> Aprobado el 26/11/2026. Fuentes: `CV-Jesus_Mora_Perez_de_Leon.pdf` y las respuestas de Jesús a los [CONFIRMAR]. La versión que genera los archivos es `tools/cv_data.py`.
+> Confirmado: Final Cut Pro (Canal Luz), DaVinci Resolve (Teleonuba), Premiere Pro (PTV Sevilla), incidencias y SO en SMR, TCP/IP, HTML/CSS y Search Console. Descartado: Git.
 > Lo marcado como **[A]** va solo en la variante Audiovisual y lo marcado como **[IT]**, solo en la variante IT.
 
 ---
@@ -15,11 +15,11 @@ Teléfono: 663 251 309 · Email: jesuusmp@gmail.com
 Portfolio web: https://jesuusmora.github.io/
 Portfolio de vídeo: https://drive.google.com/drive/folders/1DiKKjuTyknWEhI9XYWcHuupyHsGeM-8U
 Web personal: https://pixelsberry.com/
-LinkedIn: (pendiente de la URL de tu perfil, la que empieza por linkedin.com/in/…)
+LinkedIn: https://www.linkedin.com/in/jesus-mora-5a4742163/
 
 ## Perfil profesional
 
-**[A]** Operador de cámara y editor de vídeo con doble titulación de Técnico Superior en Realización y en Producción de Proyectos Audiovisuales y Espectáculos, y experiencia práctica en tres televisiones: Canal Luz TV, Teleonuba y PTV Sevilla. Grabo en plató y en exteriores, cubro informativos y ruedas de prensa, y me encargo de todo el proceso: cámara, microfonía, control de realización y montaje en Adobe Premiere Pro, hasta dejar la pieza lista para emitir o publicar. Perfil versátil: también tengo base en sistemas y redes, estudio DAM y trabajo con IA generativa.
+**[A]** Operador de cámara y editor de vídeo con doble titulación de Técnico Superior en Realización y en Producción de Proyectos Audiovisuales y Espectáculos, y experiencia práctica en tres televisiones: Canal Luz TV, Teleonuba y PTV Sevilla. Grabo en plató y en exteriores, cubro informativos y ruedas de prensa, y me encargo de todo el proceso: cámara, microfonía, control de realización y montaje en Adobe Premiere Pro, DaVinci Resolve o Final Cut Pro, hasta dejar la pieza lista para emitir o publicar. Perfil versátil: también tengo base en sistemas y redes, estudio DAM y trabajo con IA generativa.
 
 **[IT]** Técnico de soporte informático y sistemas, Técnico en Sistemas Microinformáticos y Redes (SMR) y estudiante del Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM). Tengo experiencia práctica en mantenimiento de equipos, soporte técnico a usuarios y gestión de la red de un centro educativo. Monto, configuro y reparo equipos, diagnostico incidencias de hardware y software, y trabajo con Windows, Linux, redes LAN y copias de seguridad. Tengo base en Java y SQL, y he creado y gestiono de principio a fin mi propia web, pixelsberry.com.
 
@@ -27,27 +27,27 @@ LinkedIn: (pendiente de la URL de tu perfil, la que empieza por linkedin.com/in/
 
 **Técnico de Cámara y Edición (Prácticas FCT de Realización)** · Canal Luz TV · Palos de la Frontera (Huelva) · Curso 2024-2025 (4 meses)
 - Operé la cámara en plató y en exteriores en ruedas de prensa y convocatorias institucionales de los ayuntamientos de la zona.
-- Grabé noticias y monté y edité las piezas con Adobe Premiere Pro [CONFIRMAR] para su emisión en la cadena.
+- Grabé noticias y monté y edité las piezas con Final Cut Pro para su emisión en la cadena.
 - Asistí en el control de realización durante grabaciones y emisiones en plató.
 - Coloqué la microfonía de los invitados y preparé técnicamente el plató.
 
 **Técnico de Cámara y Edición (Prácticas FCT de Realización)** · Teleonuba · Huelva · Curso 2023-2024 (2 meses)
 - Operé la cámara en plató y cubrí ruedas de prensa y actos municipales.
-- Grabé noticias y monté y edité los vídeos para su emisión.
+- Grabé noticias y monté y edité los vídeos con DaVinci Resolve para su emisión.
 - Asistí en el control de realización.
 - Coloqué la microfonía de los invitados en plató.
 
 **Técnico Audiovisual de Producción y Cámara (Prácticas FCT de Producción)** · PTV Sevilla · Sevilla · Curso 2022-2023 (4 meses)
 - Cubrí ruedas de prensa y convocatorias de los ayuntamientos de la zona.
-- Grabé noticias como operador de cámara y monté y edité las piezas que emitió la cadena.
+- Grabé noticias como operador de cámara y monté y edité con Adobe Premiere Pro las piezas que emitió la cadena.
 - Grabé en plató, coloqué la microfonía de los invitados y apoyé en el control de realización.
 
 **Técnico de Soporte Informático (Prácticas FCT de SMR)** · IES Nuevo Milenio · Zalamea la Real (Huelva) · Curso 2020-2021 (4 meses)
 - Realicé el mantenimiento de los equipos informáticos del centro.
 - Di soporte técnico a los usuarios del centro.
 - Colaboré en la gestión de la red del centro.
-- **[IT]** Diagnostiqué y resolví incidencias de hardware y software [CONFIRMAR].
-- **[IT]** Instalé y configuré sistemas operativos Windows y Linux [CONFIRMAR].
+- **[IT]** Diagnostiqué y resolví incidencias de hardware y software.
+- **[IT]** Instalé y configuré sistemas operativos Windows y Linux.
 
 ## Formación
 
@@ -60,11 +60,11 @@ LinkedIn: (pendiente de la URL de tu perfil, la que empieza por linkedin.com/in/
 
 (En la variante **[A]** los grupos van en este orden. En la **[IT]** el orden es Sistemas y redes, Desarrollo, IA, Edición, Cámara y Diseño.)
 
-- **Edición y postproducción:** Adobe Premiere Pro (avanzado), montaje y edición de vídeo, postproducción, Adobe After Effects (animación, efectos visuales y motion graphics), DaVinci Resolve (edición, etalonaje y corrección de color), CapCut (vídeo para redes sociales: Reels, TikTok y YouTube)
+- **Edición y postproducción:** Adobe Premiere Pro (avanzado), montaje y edición de vídeo, postproducción, Adobe After Effects (animación, efectos visuales y motion graphics), DaVinci Resolve (edición, etalonaje y corrección de color), Final Cut Pro, CapCut (vídeo para redes sociales: Reels, TikTok y YouTube)
 - **Cámara y realización:** operador de cámara, grabación en plató y exteriores (cámara ENG), informativos, ruedas de prensa y actos institucionales, apoyo en el control de realización, microfonía y captación de sonido, planificación y producción audiovisual, fotografía
 - **Diseño:** Adobe Photoshop (retoque fotográfico), Adobe Illustrator (diseño gráfico), Adobe Creative Cloud
-- **Sistemas y redes:** soporte técnico a usuarios (helpdesk), diagnóstico y resolución de incidencias de hardware y software, montaje, configuración y reparación de equipos y periféricos, mantenimiento preventivo y correctivo, instalación y mantenimiento de Windows y Linux, redes LAN (cableado, routers, switches y Wi-Fi), TCP/IP [CONFIRMAR], copias de seguridad
-- **Desarrollo (en formación):** Java, SQL y bases de datos, desarrollo de aplicaciones multiplataforma, HTML/CSS [CONFIRMAR], Git [CONFIRMAR], SEO, Google Search Console [CONFIRMAR]
+- **Sistemas y redes:** soporte técnico a usuarios (helpdesk), diagnóstico y resolución de incidencias de hardware y software, montaje, configuración y reparación de equipos y periféricos, mantenimiento preventivo y correctivo, instalación y mantenimiento de Windows y Linux, redes LAN (cableado, routers, switches y Wi-Fi), TCP/IP, copias de seguridad
+- **Desarrollo (en formación):** Java, SQL y bases de datos, desarrollo de aplicaciones multiplataforma, HTML/CSS, SEO, Google Search Console
 - **IA y herramientas digitales:** IA generativa (Claude Code, Gemini, Google Flow), ofimática (documentos, hojas de cálculo y presentaciones)
 
 ## Proyectos
