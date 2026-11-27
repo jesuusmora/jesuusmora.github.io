@@ -26,16 +26,19 @@ Soy operador de cámara y editor de vídeo, con doble titulación de Técnico Su
 
 He hecho prácticas en tres televisiones: Canal Luz TV, Teleonuba y PTV Sevilla. En ellas he vivido el día a día de una cadena de principio a fin. He grabado en plató y en exteriores, he cubierto noticias, ruedas de prensa y actos institucionales de los ayuntamientos de la zona, he colocado la microfonía de los invitados, he apoyado en el control de realización y he montado y editado piezas para emisión.
 
-🎥 Lo que mejor hago
+🎥 Skills audiovisuales
 • Operación de cámara en plató y en exteriores (informativos, ruedas de prensa, eventos)
 • Montaje y edición de vídeo con Adobe Premiere Pro, DaVinci Resolve (también etalonaje) y Final Cut Pro, desde la grabación hasta la pieza lista para emitir o publicar
 • After Effects, Photoshop, Illustrator y CapCut para contenido en redes sociales
 
-💻 Además
+💻 Skills técnicas y digitales
 • Técnico en Sistemas Microinformáticos y Redes: montaje y reparación de equipos, resolución de incidencias, instalación de Windows y Linux, redes locales (TCP/IP), soporte técnico a usuarios y copias de seguridad
 • Ahora estudio el Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) en MEDAC: Java, bases de datos SQL, HTML y CSS
 • Uso a diario herramientas de IA generativa (Claude Code, Gemini, Google Flow)
 • He creado y gestiono mi propia web, pixelsberry.com, con herramientas online gratuitas para usuarios de PC y creadores de vídeo y fotografía: diseño, dominio, hosting, SEO (Google Search Console) y redes sociales
+
+🤝 Soft skills
+• Trabajo en equipo, resolución de problemas, capacidad de aprendizaje y creatividad
 
 📍 Zalamea la Real (Huelva), con disponibilidad para desplazarme a Huelva y Sevilla. Disponibilidad inmediata (solo tengo clase los jueves).
 
@@ -43,7 +46,7 @@ He hecho prácticas en tres televisiones: Canal Luz TV, Teleonuba y PTV Sevilla.
 ✉ jesuusmp@gmail.com
 ```
 
-### Aptitudes (las 50 más relevantes, por orden)
+### Aptitudes / Skills (las 50 más relevantes, por orden)
 
 1. Operación de cámara
 2. Edición de vídeo
@@ -96,7 +99,7 @@ He hecho prácticas en tres televisiones: Canal Luz TV, Teleonuba y PTV Sevilla.
 49. Google Search Console
 50. Trabajo en equipo
 
-LinkedIn deja **destacar 5 aptitudes** en tu perfil. Te recomiendo: Operación de cámara, Edición de vídeo, Adobe Premiere Pro, Producción audiovisual y Soporte técnico.
+LinkedIn deja **destacar 5 aptitudes (skills)** en tu perfil. Te recomiendo: Operación de cámara, Edición de vídeo, Adobe Premiere Pro, Producción audiovisual y Soporte técnico.
 
 ### Experiencia
 
@@ -169,7 +172,7 @@ Operador de cámara y editor de vídeo con doble titulación de Técnico Superio
 Portfolio: https://jesuusmora.github.io/
 ```
 
-### Conocimientos y aptitudes (añádelos uno a uno)
+### Conocimientos y aptitudes / skills (añádelos uno a uno)
 Adobe Premiere Pro · Edición de vídeo · Montaje de vídeo · Operador de cámara · Cámara ENG · Postproducción · Producción audiovisual · Realización · Control de realización · Microfonía · DaVinci Resolve · Final Cut Pro · Etalonaje · Adobe After Effects · Motion graphics · Adobe Photoshop · Adobe Illustrator · CapCut · Fotografía · IA generativa · Soporte técnico · Helpdesk · Resolución de incidencias · Mantenimiento de equipos informáticos · Windows · Linux · Redes LAN · TCP/IP · Copias de seguridad · Java · SQL · HTML/CSS · SEO · Trabajo en equipo
 
 ### Experiencia (campos de InfoJobs)

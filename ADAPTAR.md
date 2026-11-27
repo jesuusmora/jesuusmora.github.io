@@ -30,7 +30,7 @@ En "Acción" usa siempre una de estas cuatro:
 
 ### 4. Propón los cambios mínimos
 - Un **perfil profesional** reescrito para esta oferta: 3-4 líneas, con el nombre exacto del puesto en la primera frase y sin la palabra "junior".
-- El orden recomendado de los grupos de competencias.
+- El orden recomendado de los grupos de competencias técnicas (skills).
 - Qué viñetas subir o bajar en cada experiencia.
 - Si lo pido, aplica los cambios en una copia (`tools/cv_data_<empresa>.py`) y genera un PDF con el nombre `CV_Jesus_Mora_Perez_de_Leon_<Puesto>.pdf`. No toques la versión maestra.
 
@@ -42,7 +42,8 @@ En "Acción" usa siempre una de estas cuatro:
 ### Reglas fijas
 - No mencionar ningún trabajo de hostelería.
 - No poner la fecha de nacimiento.
-- No usar la palabra "junior".
+- No usar la palabra "junior" ni "proactivo/proactividad" (suenan a texto de IA); usa sinónimos como "resolutivo" o "con iniciativa".
+- Usa la palabra "skills" donde encaje (por ejemplo "soft skills", "Competencias técnicas (Skills)"), porque es una palabra clave que buscan los ATS y los reclutadores.
 - Movilidad: Huelva y Sevilla. Tengo carnet B, pero no coche (no lo menciones, salvo que la oferta exija vehículo propio; en ese caso, avísame).
 - Clase solo los jueves de 12:00 a 20:00 h.
 - El CV que se envía a portales debe cumplir las reglas ATS: una columna, sin tablas, títulos de sección estándar y un máximo de 2 páginas.
