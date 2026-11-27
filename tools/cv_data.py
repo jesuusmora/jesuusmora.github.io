@@ -202,3 +202,13 @@ def contacto():
     if LINKEDIN:
         lineas.append(["LinkedIn: ", (LINKEDIN, LINKEDIN)])
     return lineas
+
+
+# Etiquetas del documento (las usa build_cv.py)
+ETIQUETAS = {
+    "lang": "es", "lang_docx": "es-ES", "sufijo": "", "slug_sufijo": "",
+    "secciones": ["Perfil profesional", "Experiencia", "Formación", "Competencias técnicas (Skills)",
+                  "Proyectos", "Idiomas", "Información adicional"],
+    "enlace": "Enlace", "foto_alt": "Foto de", "variante": "VARIANTE",
+    "texto_plano": "cv-texto-plano.txt",
+}

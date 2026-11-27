@@ -1,7 +1,8 @@
 """Genera el CV en HTML (A4), PDF (Edge headless), DOCX (python-docx) y texto plano.
 
 Uso:  py tools/build_cv.py
-Edita el contenido en tools/cv_data.py, nunca en los archivos generados.
+Edita el contenido en tools/cv_data.py (español) y tools/cv_data_en.py (inglés),
+nunca en los archivos generados.
 """
 import html
 import shutil
@@ -17,7 +18,10 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
-import cv_data as D
+import cv_data
+import cv_data_en
+
+D = cv_data  # se cambia en main() para cada idioma
 
 ROOT = Path(__file__).resolve().parent.parent
 CV = ROOT / "cv"
@@ -74,9 +78,10 @@ def segs_text(segs):
 # ---------------------------------------------------------------- HTML
 def render_html(v, foto):
     V = D.VARIANTES[v]
+    S = D.ETIQUETAS["secciones"]
     comp = D.competencias()
     parts = [f"""<!doctype html>
-<html lang="es"><head><meta charset="utf-8">
+<html lang="{D.ETIQUETAS['lang']}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CV {esc(D.NOMBRE)} – {esc(V['titulo'])}</title>
 <meta name="author" content="{esc(D.NOMBRE)}">
@@ -88,37 +93,37 @@ def render_html(v, foto):
     parts += [f"<p>{segs_html(l)}</p>" for l in D.contacto()]
     parts.append("</div></div>")
     if foto:
-        parts.append(f'<img src="../img/foto.webp" alt="Foto de {esc(D.NOMBRE)}">')
+        parts.append(f'<img src="../img/foto.webp" alt="{esc(D.ETIQUETAS['foto_alt'])} {esc(D.NOMBRE)}">')
     parts.append("</header>")
 
-    parts.append(f"<h2>Perfil profesional</h2><p>{esc(V['perfil'])}</p>")
+    parts.append(f"<h2>{S[0]}</h2><p>{esc(V['perfil'])}</p>")
 
-    parts.append("<h2>Experiencia</h2>")
+    parts.append(f"<h2>{S[1]}</h2>")
     for e in D.experiencia(v):
         parts.append(f'<div class="bloque"><h3><strong>{esc(e["cargo"])}</strong> · {esc(e["empresa"])} · '
                      f'{esc(e["ciudad"])} · <span class="f">{esc(e["fechas"])}</span></h3><ul>'
                      + "".join(f"<li>{esc(b)}</li>" for b in e["vinetas"]) + "</ul></div>")
 
-    parts.append("<h2>Formación</h2>")
+    parts.append(f"<h2>{S[2]}</h2>")
     for f in D.FORMACION:
         parts.append(f'<div class="bloque"><h3><strong>{esc(f["titulo"])}</strong> · {esc(f["centro"])} · '
                      f'{esc(f["ciudad"])} · <span class="f">{esc(f["fechas"])}</span></h3></div>')
 
-    parts.append('<h2>Competencias técnicas (Skills)</h2><div class="comp">')
+    parts.append(f'<h2>{S[3]}</h2><div class="comp">')
     for k in V["orden_competencias"]:
         t, body = comp[k]
         parts.append(f"<p><strong>{esc(t)}:</strong> {esc(body)}</p>")
     parts.append("</div>")
 
-    parts.append("<h2>Proyectos</h2>")
+    parts.append(f"<h2>{S[4]}</h2>")
     for p in D.PROYECTOS:
         parts.append(f'<div class="bloque"><h3><strong>{esc(p["titulo"])}</strong> · {esc(p["tipo"])} · '
                      f'<span class="f">{esc(p["fechas"])}</span></h3><ul>'
                      + "".join(f"<li>{esc(b)}</li>" for b in p["vinetas"])
-                     + f'<li>Enlace: <a href="{esc(p["url"])}">{esc(p["url"])}</a></li></ul></div>')
+                     + f'<li>{D.ETIQUETAS["enlace"]}: <a href="{esc(p["url"])}">{esc(p["url"])}</a></li></ul></div>')
 
-    parts.append("<h2>Idiomas</h2><ul>" + "".join(f"<li>{esc(i)}</li>" for i in D.IDIOMAS) + "</ul>")
-    parts.append("<h2>Información adicional</h2><ul>" + "".join(f"<li>{esc(i)}</li>" for i in D.ADICIONAL) + "</ul>")
+    parts.append(f"<h2>{S[5]}</h2><ul>" + "".join(f"<li>{esc(i)}</li>" for i in D.IDIOMAS) + "</ul>")
+    parts.append(f"<h2>{S[6]}</h2><ul>" + "".join(f"<li>{esc(i)}</li>" for i in D.ADICIONAL) + "</ul>")
     parts.append("</body></html>\n")
     return "\n".join(parts)
 
@@ -126,25 +131,26 @@ def render_html(v, foto):
 # ---------------------------------------------------------------- TEXTO PLANO
 def render_txt(v):
     V = D.VARIANTES[v]
+    S = [s.upper() for s in D.ETIQUETAS["secciones"]]
     comp = D.competencias()
     L = [D.NOMBRE.upper(), V["titular"], ""]
     L += [segs_text(l) for l in D.contacto()]
-    L += ["", "PERFIL PROFESIONAL", V["perfil"], "", "EXPERIENCIA"]
+    L += ["", S[0], V["perfil"], "", S[1]]
     for e in D.experiencia(v):
         L.append(f"{e['cargo']} · {e['empresa']} · {e['ciudad']} · {e['fechas']}")
         L += [f"- {b}" for b in e["vinetas"]]
         L.append("")
-    L.append("FORMACIÓN")
+    L.append(S[2])
     L += [f"{f['titulo']} · {f['centro']} · {f['ciudad']} · {f['fechas']}" for f in D.FORMACION]
-    L += ["", "COMPETENCIAS TÉCNICAS (SKILLS)"]
+    L += ["", S[3]]
     L += [f"{comp[k][0]}: {comp[k][1]}" for k in V["orden_competencias"]]
-    L += ["", "PROYECTOS"]
+    L += ["", S[4]]
     for p in D.PROYECTOS:
         L.append(f"{p['titulo']} · {p['tipo']} · {p['fechas']}")
         L += [f"- {b}" for b in p["vinetas"]]
-        L.append(f"- Enlace: {p['url']}")
-    L += ["", "IDIOMAS"] + [f"- {i}" for i in D.IDIOMAS]
-    L += ["", "INFORMACIÓN ADICIONAL"] + [f"- {i}" for i in D.ADICIONAL]
+        L.append(f"- {D.ETIQUETAS['enlace']}: {p['url']}")
+    L += ["", S[5]] + [f"- {i}" for i in D.IDIOMAS]
+    L += ["", S[6]] + [f"- {i}" for i in D.ADICIONAL]
     return "\n".join(L)
 
 
@@ -190,6 +196,7 @@ def style_font(style, size, bold=None, color=None):
 
 def render_docx(v, out):
     V = D.VARIANTES[v]
+    S = D.ETIQUETAS["secciones"]
     comp = D.competencias()
     doc = Document()
     for s in doc.sections:
@@ -227,38 +234,38 @@ def render_docx(v, out):
             else:
                 p.add_run(s)
 
-    doc.add_heading("Perfil profesional", level=1)
+    doc.add_heading(S[0], level=1)
     doc.add_paragraph(V["perfil"])
 
-    doc.add_heading("Experiencia", level=1)
+    doc.add_heading(S[1], level=1)
     for e in D.experiencia(v):
         doc.add_heading(f"{e['cargo']} · {e['empresa']} · {e['ciudad']} · {e['fechas']}", level=2)
         for b in e["vinetas"]:
             doc.add_paragraph(b, style="List Bullet")
 
-    doc.add_heading("Formación", level=1)
+    doc.add_heading(S[2], level=1)
     for f in D.FORMACION:
         doc.add_heading(f"{f['titulo']} · {f['centro']} · {f['ciudad']} · {f['fechas']}", level=2)
 
-    doc.add_heading("Competencias técnicas (Skills)", level=1)
+    doc.add_heading(S[3], level=1)
     for k in V["orden_competencias"]:
         p = doc.add_paragraph()
         p.add_run(comp[k][0] + ": ").bold = True
         p.add_run(comp[k][1])
 
-    doc.add_heading("Proyectos", level=1)
+    doc.add_heading(S[4], level=1)
     for pr in D.PROYECTOS:
         doc.add_heading(f"{pr['titulo']} · {pr['tipo']} · {pr['fechas']}", level=2)
         for b in pr["vinetas"]:
             doc.add_paragraph(b, style="List Bullet")
         p = doc.add_paragraph(style="List Bullet")
-        p.add_run("Enlace: ")
+        p.add_run(D.ETIQUETAS["enlace"] + ": ")
         add_link(p, pr["url"], pr["url"])
 
-    doc.add_heading("Idiomas", level=1)
+    doc.add_heading(S[5], level=1)
     for i in D.IDIOMAS:
         doc.add_paragraph(i, style="List Bullet")
-    doc.add_heading("Información adicional", level=1)
+    doc.add_heading(S[6], level=1)
     for i in D.ADICIONAL:
         doc.add_paragraph(i, style="List Bullet")
 
@@ -267,7 +274,7 @@ def render_docx(v, out):
     cp.author = D.NOMBRE
     cp.subject = V["titular"]
     cp.keywords = "CV, " + V["titular"].replace(" · ", ", ")
-    cp.language = "es-ES"
+    cp.language = D.ETIQUETAS["lang_docx"]
     doc.save(out)
 
 
@@ -300,23 +307,32 @@ def print_pdf(html_path, pdf_path, title, subject):
         shutil.rmtree(profile, ignore_errors=True)
 
 
-def main():
-    CV.mkdir(exist_ok=True)
+def build(mod):
+    """Genera todos los archivos de un idioma (mod = cv_data o cv_data_en)."""
+    global D
+    D = mod
+    E = D.ETIQUETAS
     txt_all = []
     for v, V in D.VARIANTES.items():
         for foto in (False, True):
-            name = f"cv-{V['slug']}{'-confoto' if foto else ''}.html"
+            name = f"cv-{V['slug']}{'-confoto' if foto else ''}{E['slug_sufijo']}.html"
             hp = CV / name
             hp.write_text(render_html(v, foto), encoding="utf-8")
-            pdf = CV / f"{BASE}_{V['nombre_archivo']}{'_ConFoto' if foto else ''}.pdf"
+            pdf = CV / f"{BASE}_{V['nombre_archivo']}{'_ConFoto' if foto else ''}{E['sufijo']}.pdf"
             n = print_pdf(hp, pdf, f"CV {D.NOMBRE} – {V['titulo']}", V["titular"])
             print(f"{pdf.name}: {n} página(s), {pdf.stat().st_size / 1024:.0f} KB")
-        dx = CV / f"{BASE}_{V['nombre_archivo']}.docx"
+        dx = CV / f"{BASE}_{V['nombre_archivo']}{E['sufijo']}.docx"
         render_docx(v, dx)
         print(f"{dx.name}: OK")
-        txt_all.append(f"==================== VARIANTE {V['titulo'].upper()} ====================\n\n{render_txt(v)}\n")
-    (CV / "cv-texto-plano.txt").write_text("\n\n".join(txt_all), encoding="utf-8")
-    print("cv-texto-plano.txt: OK")
+        txt_all.append(f"==================== {E['variante']} {V['titulo'].upper()} ====================\n\n{render_txt(v)}\n")
+    (CV / E["texto_plano"]).write_text("\n\n".join(txt_all), encoding="utf-8")
+    print(f"{E['texto_plano']}: OK")
+
+
+def main():
+    CV.mkdir(exist_ok=True)
+    for mod in (cv_data, cv_data_en):
+        build(mod)
 
 
 if __name__ == "__main__":

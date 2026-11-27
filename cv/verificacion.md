@@ -117,3 +117,47 @@ Jesús Mora Pérez de León Operador de Cámara y Editor de Vídeo · Técnico S
 ## 5. Términos en `False` en CONFIRMAR (no aparecen)
 
 - `git`
+
+## 6. CV en inglés (variante Audiovisual)
+
+| PDF | Páginas | Título | 7 secciones en inglés | Orden | Contacto | Raros | Prohibidos | Restos en español |
+|---|---|---|---|---|---|---|---|---|
+| CV_Jesus_Mora_Perez_de_Leon_Audiovisual_EN.pdf | 2 | CV Jesús Mora Pérez de León – Audiovisual (English) | ✅ | ✅ | ✅ | ✅ | ✅ ninguno | ✅ ninguno |
+| CV_Jesus_Mora_Perez_de_Leon_Audiovisual_ConFoto_EN.pdf | 2 | CV Jesús Mora Pérez de León – Audiovisual (English) | ✅ | ✅ | ✅ | ✅ | ✅ ninguno | ✅ ninguno |
+
+DOCX en inglés: Heading 1 ✅ (Professional Summary, Experience, Education, Technical Skills, Projects, Languages, Additional Information)
+
+| Palabra clave (inglés) | ¿Aparece? |
+|---|---|
+| camera operator | ✅ sí |
+| video editing | ✅ sí |
+| Adobe Premiere Pro | ✅ sí |
+| DaVinci Resolve | ✅ sí |
+| Final Cut Pro | ✅ sí |
+| After Effects | ✅ sí |
+| post-production | ✅ sí |
+| color grading | ✅ sí |
+| motion graphics | ✅ sí |
+| ENG camera | ✅ sí |
+| control room | ✅ sí |
+| press conferences | ✅ sí |
+| broadcast | ✅ sí |
+| Photoshop | ✅ sí |
+| Illustrator | ✅ sí |
+| CapCut | ✅ sí |
+| photography | ✅ sí |
+| technical support | ✅ sí |
+| helpdesk | ✅ sí |
+| Windows | ✅ sí |
+| Linux | ✅ sí |
+| TCP/IP | ✅ sí |
+| Java | ✅ sí |
+| SQL | ✅ sí |
+| HTML/CSS | ✅ sí |
+| SEO | ✅ sí |
+| generative AI | ✅ sí |
+| skills | ✅ sí |
+| teamwork | ✅ sí |
+| problem solving | ✅ sí |
+| available immediately | ✅ sí |
+| **Total** | **31/31** |

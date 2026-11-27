@@ -107,13 +107,14 @@ def pdf_text(p):
         return "\n".join(pg.get_text() for pg in d), dict(d.metadata), d.page_count
 
 
-def check_pdf(p):
+def check_pdf(p, secciones=None):
+    secciones = secciones or SECCIONES
     raw, meta, pages = pdf_text(p)
     t = norm(raw)
     low = t.lower()
     out = {"pages": pages, "title": meta.get("title"), "author": meta.get("author")}
     lines = [ln.strip() for ln in raw.splitlines()]
-    pos = [lines.index(s) if s in lines else -1 for s in SECCIONES]  # títulos como línea propia
+    pos = [lines.index(s) if s in lines else -1 for s in secciones]  # títulos como línea propia
     out["secciones_presentes"] = all(x >= 0 for x in pos)
     out["orden_ok"] = out["secciones_presentes"] and pos == sorted(pos)
     out["faltan"] = [s for s in OBLIGATORIOS if s.lower() not in low]
@@ -185,12 +186,64 @@ def main():
     pend = [k for k, val in D.CONFIRMAR.items() if not val]
     L += ["## 5. Términos en `False` en CONFIRMAR (no aparecen)", "", *[f"- `{k}`" for k in pend], ""]
 
+    L += check_en()
     (CV / "verificacion.md").write_text("\n".join(L), encoding="utf-8")
     for k, r in results.items():
         print(k, r["pages"], "pág |", "orden OK" if r["orden_ok"] else "ORDEN MAL", "| faltan:", r["faltan"], "| raros:", r["raros"], "| prohibidos:", r["prohibidos"])
     for title, cnt, n in summary:
         print(f"{title}: Audiovisual {cnt['Audiovisual']}/{n} · IT {cnt['IT']}/{n}")
     print("LinkedIn headlines:", [len(h) for h in heads])
+
+
+# ---------------------------------------------------------------- CV en inglés
+SECCIONES_EN = ["Professional Summary", "Experience", "Education", "Technical Skills",
+                "Projects", "Languages", "Additional Information"]
+RESTOS_ES = ["experiencia", "formación", "enlace", "teléfono", "prácticas", "grabé", "operé", "monté",
+             "curso 20", "competencias", "idiomas", "información", "perfil profesional", "disponibilidad"]
+KW_EN = {
+    "camera operator": r"camera operat", "video editing": r"video editing|video editor",
+    "Adobe Premiere Pro": r"premiere pro", "DaVinci Resolve": r"davinci resolve", "Final Cut Pro": r"final cut pro",
+    "After Effects": r"after effects", "post-production": r"post-production", "color grading": r"color grading",
+    "motion graphics": r"motion graphics", "ENG camera": r"eng camera", "control room": r"control room",
+    "press conferences": r"press conferences", "broadcast": r"broadcast", "Photoshop": r"photoshop",
+    "Illustrator": r"illustrator", "CapCut": r"capcut", "photography": r"photography",
+    "technical support": r"technical support", "helpdesk": r"helpdesk", "Windows": r"\bwindows\b",
+    "Linux": r"\blinux\b", "TCP/IP": r"tcp/ip", "Java": r"\bjava\b", "SQL": r"\bsql\b", "HTML/CSS": r"html/css",
+    "SEO": r"\bseo\b", "generative AI": r"generative ai", "skills": r"\bskills\b",
+    "teamwork": r"teamwork", "problem solving": r"problem solving", "available immediately": r"available immediately",
+}
+
+
+def check_en():
+    L = ["## 6. CV en inglés (variante Audiovisual)", "",
+         "| PDF | Páginas | Título | 7 secciones en inglés | Orden | Contacto | Raros | Prohibidos | Restos en español |",
+         "|---|---|---|---|---|---|---|---|---|"]
+    res = {}
+    for suf in ("_EN", "_ConFoto_EN"):
+        name = f"{BASE}_Audiovisual{suf}.pdf"
+        r = check_pdf(CV / name, SECCIONES_EN)
+        r["restos"] = [w for w in RESTOS_ES if w in r["text"]]
+        res[suf] = r
+        L.append(f"| {name} | {r['pages']} | {r['title']} | {'✅' if r['secciones_presentes'] else '❌'} | "
+                 f"{'✅' if r['orden_ok'] else '❌'} | {'✅' if not r['faltan'] else '❌ ' + ', '.join(r['faltan'])} | "
+                 f"{'✅' if not r['raros'] else '❌'} | {'✅ ninguno' if not r['prohibidos'] else '❌ ' + ', '.join(r['prohibidos'])} | "
+                 f"{'✅ ninguno' if not r['restos'] else '⚠ ' + ', '.join(r['restos'])} |")
+    d = Document(CV / f"{BASE}_Audiovisual_EN.docx")
+    h1 = [p.text for p in d.paragraphs if p.style.name == "Heading 1"]
+    L += ["", f"DOCX en inglés: Heading 1 {'✅' if h1 == SECCIONES_EN else '❌'} ({', '.join(h1)})", "",
+          "| Palabra clave (inglés) | ¿Aparece? |", "|---|---|"]
+    txt = res["_EN"]["text"]
+    ok = 0
+    for k, rx in KW_EN.items():
+        hit = re.search(rx, txt) is not None
+        ok += hit
+        L.append(f"| {k} | {'✅ sí' if hit else '❌ no'} |")
+    L += [f"| **Total** | **{ok}/{len(KW_EN)}** |", ""]
+    for suf, r in res.items():
+        print("EN" + suf, r["pages"], "pág |", "orden OK" if r["orden_ok"] else "ORDEN MAL", "| faltan:", r["faltan"],
+              "| prohibidos:", r["prohibidos"], "| restos ES:", r["restos"])
+    print("DOCX EN headings OK:", h1 == SECCIONES_EN, "| keywords EN:", f"{ok}/{len(KW_EN)}")
+    return L
 
 
 if __name__ == "__main__":
