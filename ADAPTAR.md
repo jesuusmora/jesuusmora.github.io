@@ -44,6 +44,6 @@ En "Acción" usa siempre una de estas cuatro:
 - No poner la fecha de nacimiento.
 - No usar la palabra "junior" ni "proactivo/proactividad" (suenan a texto de IA); usa sinónimos como "resolutivo" o "con iniciativa".
 - Usa la palabra "skills" donde encaje (por ejemplo "soft skills", "Competencias técnicas (Skills)"), porque es una palabra clave que buscan los ATS y los reclutadores.
-- Movilidad: Huelva y Sevilla. Tengo carnet B, pero no coche (no lo menciones, salvo que la oferta exija vehículo propio; en ese caso, avísame).
+- Movilidad: pon solo "Disponibilidad para desplazarme", sin nombrar ciudades, para no cerrar puertas. Vivo en Zalamea la Real (Huelva). Tengo carnet B, pero no coche (no lo menciones, salvo que la oferta exija vehículo propio; en ese caso, avísame).
 - Clase solo los jueves de 12:00 a 20:00 h.
 - El CV que se envía a portales debe cumplir las reglas ATS: una columna, sin tablas, títulos de sección estándar y un máximo de 2 páginas.

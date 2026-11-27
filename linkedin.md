@@ -40,7 +40,7 @@ He hecho prácticas en tres televisiones: Canal Luz TV, Teleonuba y PTV Sevilla.
 🤝 Soft skills
 • Trabajo en equipo, resolución de problemas, capacidad de aprendizaje y creatividad
 
-📍 Zalamea la Real (Huelva), con disponibilidad para desplazarme a Huelva y Sevilla. Disponibilidad inmediata (solo tengo clase los jueves).
+📍 Zalamea la Real (Huelva), con disponibilidad para desplazarme. Disponibilidad inmediata (solo tengo clase los jueves).
 
 ▶ Portfolio: https://jesuusmora.github.io/
 ✉ jesuusmp@gmail.com
@@ -149,7 +149,7 @@ https://pixelsberry.com/
 ```
 
 ### Consejos rápidos
-- Activa **"Open to Work"** y añade estos cargos: Operador de cámara, Editor de vídeo, Técnico audiovisual, Ayudante de realización, Técnico de soporte informático. Ubicaciones: Huelva y Sevilla.
+- Activa **"Open to Work"** y añade estos cargos: Operador de cámara, Editor de vídeo, Técnico audiovisual, Ayudante de realización, Técnico de soporte informático. Ubicaciones: Huelva, Sevilla y cualquier otra ciudad que te interese (no te limites a dos).
 - Personaliza tu URL (opcional): ahora es `linkedin.com/in/jesus-mora-5a4742163`. En **Yo → Ver perfil → Editar perfil público y URL** puedes cambiarla, por ejemplo a `linkedin.com/in/jesus-mora-perez-de-leon`. Si la cambias, avísame para actualizar el CV y la web.
 - En **Destacados**, añade el enlace a tu portfolio web y a pixelsberry.com.
 
@@ -168,7 +168,7 @@ Técnico de Soporte Informático · Técnico en Sistemas Microinformáticos y Re
 
 ### "Sobre mí" / Carta de presentación genérica
 ```
-Operador de cámara y editor de vídeo con doble titulación de Técnico Superior (Realización y Producción Audiovisual) y experiencia práctica en tres televisiones: Canal Luz TV, Teleonuba y PTV Sevilla. Grabo en plató y en exteriores, cubro informativos y ruedas de prensa, coloco la microfonía, apoyo en el control de realización y monto las piezas en Adobe Premiere Pro, DaVinci Resolve o Final Cut Pro hasta dejarlas listas para emitir o publicar. Además soy Técnico en Sistemas Microinformáticos y Redes, estudio DAM y gestiono mi propia web (pixelsberry.com). Disponibilidad inmediata y para desplazarme a Huelva y Sevilla.
+Operador de cámara y editor de vídeo con doble titulación de Técnico Superior (Realización y Producción Audiovisual) y experiencia práctica en tres televisiones: Canal Luz TV, Teleonuba y PTV Sevilla. Grabo en plató y en exteriores, cubro informativos y ruedas de prensa, coloco la microfonía, apoyo en el control de realización y monto las piezas en Adobe Premiere Pro, DaVinci Resolve o Final Cut Pro hasta dejarlas listas para emitir o publicar. Además soy Técnico en Sistemas Microinformáticos y Redes, estudio DAM y gestiono mi propia web (pixelsberry.com). Disponibilidad inmediata y para desplazarme.
 Portfolio: https://jesuusmora.github.io/
 ```
 
@@ -189,5 +189,5 @@ Español: nativo · Inglés: nivel básico (A2). En "comentarios" indica: prepar
 
 ### Otros datos
 - Carnet de conducir: B.
-- Disponibilidad para viajar o cambiar de residencia: marca "viajar" (Huelva y Sevilla).
+- Disponibilidad para viajar o cambiar de residencia: marca "viajar".
 - Incorporación: inmediata.

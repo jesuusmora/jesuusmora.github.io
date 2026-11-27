@@ -14,7 +14,7 @@ Generado por `tools/verify.py`. El texto se extrae de los PDF con PyMuPDF, que e
 Inicio del texto extraído (variante Audiovisual):
 
 ```
-Jesús Mora Pérez de León Operador de Cámara y Editor de Vídeo · Técnico Superior en Realización y Producción Audiovisual Zalamea la Real (Huelva) · Disponibilidad para desplazarme a Huelva y Sevilla Teléfono: +34 663 251 309 · Email: jesuusmp@gmail.com Portfol
+Jesús Mora Pérez de León Operador de Cámara y Editor de Vídeo · Técnico Superior en Realización y Producción Audiovisual Zalamea la Real (Huelva) · Disponibilidad para desplazarme Teléfono: +34 663 251 309 · Email: jesuusmp@gmail.com Portfolio web: https://jes
 ```
 
 ## 2. DOCX

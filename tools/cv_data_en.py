@@ -135,14 +135,14 @@ IDIOMAS = ["Spanish: native", "English: basic (A2), currently preparing for B2"]
 
 ADICIONAL = [
     "Available immediately, compatible with my studies (classes only on Thursdays, 12:00–20:00).",
-    "Driving licence (category B). Willing to travel to Huelva and Seville.",
+    "Driving licence (category B). Willing to travel.",
     "Soft skills: teamwork, problem solving, ability to learn and creativity.",
 ]
 
 
 def contacto():
     lineas = [
-        ["Zalamea la Real (Huelva, Spain) · Willing to travel to Huelva and Seville"],
+        ["Zalamea la Real (Huelva, Spain) · Willing to travel"],
         ["Phone: ", (TELEFONO_HREF, TELEFONO), " · Email: ", (f"mailto:{EMAIL}", EMAIL)],
         ["Portfolio: ", (WEB_PORTFOLIO, WEB_PORTFOLIO)],
         ["Video portfolio: ", (DRIVE, DRIVE)],

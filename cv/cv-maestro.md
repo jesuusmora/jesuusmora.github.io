@@ -10,7 +10,7 @@
 **[A]** Operador de Cámara y Editor de Vídeo · Técnico Superior en Realización y Producción Audiovisual
 **[IT]** Técnico de Soporte Informático · Técnico en Sistemas Microinformáticos y Redes · Estudiante de DAM
 
-Zalamea la Real (Huelva) · Disponibilidad para desplazarme a Huelva y Sevilla
+Zalamea la Real (Huelva) · Disponibilidad para desplazarme
 Teléfono: 663 251 309 · Email: jesuusmp@gmail.com
 Portfolio web: https://jesuusmora.github.io/
 Portfolio de vídeo: https://drive.google.com/drive/folders/1DiKKjuTyknWEhI9XYWcHuupyHsGeM-8U
@@ -86,5 +86,5 @@ LinkedIn: https://www.linkedin.com/in/jesus-mora-5a4742163/
 ## Información adicional
 
 - Disponibilidad inmediata, compatible con mis estudios (solo tengo clase los jueves de 12:00 a 20:00 h).
-- Carnet de conducir B. Disponibilidad para desplazarme a Huelva y Sevilla.
+- Carnet de conducir B. Disponibilidad para desplazarme.
 - Soft skills (competencias personales): trabajo en equipo, resolución de problemas, capacidad de aprendizaje y creatividad.
