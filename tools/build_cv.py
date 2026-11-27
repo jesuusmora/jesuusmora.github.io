@@ -104,7 +104,7 @@ def render_html(v, foto):
         parts.append(f'<div class="bloque"><h3><strong>{esc(f["titulo"])}</strong> · {esc(f["centro"])} · '
                      f'{esc(f["ciudad"])} · <span class="f">{esc(f["fechas"])}</span></h3></div>')
 
-    parts.append('<h2>Competencias técnicas</h2><div class="comp">')
+    parts.append('<h2>Competencias técnicas (Skills)</h2><div class="comp">')
     for k in V["orden_competencias"]:
         t, body = comp[k]
         parts.append(f"<p><strong>{esc(t)}:</strong> {esc(body)}</p>")
@@ -136,7 +136,7 @@ def render_txt(v):
         L.append("")
     L.append("FORMACIÓN")
     L += [f"{f['titulo']} · {f['centro']} · {f['ciudad']} · {f['fechas']}" for f in D.FORMACION]
-    L += ["", "COMPETENCIAS TÉCNICAS"]
+    L += ["", "COMPETENCIAS TÉCNICAS (SKILLS)"]
     L += [f"{comp[k][0]}: {comp[k][1]}" for k in V["orden_competencias"]]
     L += ["", "PROYECTOS"]
     for p in D.PROYECTOS:
@@ -240,7 +240,7 @@ def render_docx(v, out):
     for f in D.FORMACION:
         doc.add_heading(f"{f['titulo']} · {f['centro']} · {f['ciudad']} · {f['fechas']}", level=2)
 
-    doc.add_heading("Competencias técnicas", level=1)
+    doc.add_heading("Competencias técnicas (Skills)", level=1)
     for k in V["orden_competencias"]:
         p = doc.add_paragraph()
         p.add_run(comp[k][0] + ": ").bold = True

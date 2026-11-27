@@ -42,7 +42,7 @@ Técnico Superior en Realización de Proyectos Audiovisuales y Espectáculos · 
 Técnico Superior en Producción de Audiovisuales y Espectáculos · IES Néstor Almendros · Tomares (Sevilla) · 2021 – 2023
 Técnico en Sistemas Microinformáticos y Redes (Grado Medio) · IES Diego Angulo · Valverde del Camino (Huelva) · 2019 – 2021
 
-COMPETENCIAS TÉCNICAS
+COMPETENCIAS TÉCNICAS (SKILLS)
 Edición y postproducción: Adobe Premiere Pro (nivel avanzado), DaVinci Resolve (edición, etalonaje y corrección de color), Final Cut Pro, montaje de vídeo, edición de vídeo, postproducción, Adobe After Effects (animación, efectos visuales y motion graphics), CapCut (contenido para redes sociales: Reels, TikTok y YouTube)
 Cámara y realización: Operador de cámara, cámara ENG, grabación en plató y exteriores, informativos, ruedas de prensa y actos institucionales, apoyo en el control de realización, microfonía y captación de sonido, planificación y producción audiovisual, fotografía
 Diseño: Adobe Photoshop (retoque fotográfico), Adobe Illustrator (diseño gráfico), Adobe Creative Cloud
@@ -66,7 +66,7 @@ IDIOMAS
 INFORMACIÓN ADICIONAL
 - Disponibilidad inmediata, compatible con mis estudios (solo tengo clase los jueves de 12:00 a 20:00 h).
 - Carnet de conducir B. Disponibilidad para desplazarme a Huelva y Sevilla.
-- Competencias personales: trabajo en equipo, resolución de problemas, capacidad de aprendizaje y creatividad.
+- Soft skills (competencias personales): trabajo en equipo, resolución de problemas, capacidad de aprendizaje y creatividad.
 
 
 ==================== VARIANTE SOPORTE TÉCNICO IT ====================
@@ -115,7 +115,7 @@ Técnico Superior en Realización de Proyectos Audiovisuales y Espectáculos · 
 Técnico Superior en Producción de Audiovisuales y Espectáculos · IES Néstor Almendros · Tomares (Sevilla) · 2021 – 2023
 Técnico en Sistemas Microinformáticos y Redes (Grado Medio) · IES Diego Angulo · Valverde del Camino (Huelva) · 2019 – 2021
 
-COMPETENCIAS TÉCNICAS
+COMPETENCIAS TÉCNICAS (SKILLS)
 Sistemas y redes: Soporte técnico, soporte a usuarios y helpdesk, diagnóstico de hardware y software, resolución de incidencias, montaje y reparación de equipos y periféricos, mantenimiento preventivo y correctivo, instalación de sistemas operativos Windows y Linux, redes LAN (cableado, routers, switches y Wi-Fi), TCP/IP, copias de seguridad
 Desarrollo (en formación): Java, SQL y bases de datos, desarrollo de aplicaciones multiplataforma (DAM), HTML/CSS
 IA y herramientas digitales: IA generativa (Claude Code, Gemini, Google Flow), SEO y posicionamiento en Google, Google Search Console, gestión de dominio y hosting, ofimática (documentos, hojas de cálculo y presentaciones)
@@ -139,4 +139,4 @@ IDIOMAS
 INFORMACIÓN ADICIONAL
 - Disponibilidad inmediata, compatible con mis estudios (solo tengo clase los jueves de 12:00 a 20:00 h).
 - Carnet de conducir B. Disponibilidad para desplazarme a Huelva y Sevilla.
-- Competencias personales: trabajo en equipo, resolución de problemas, capacidad de aprendizaje y creatividad.
+- Soft skills (competencias personales): trabajo en equipo, resolución de problemas, capacidad de aprendizaje y creatividad.

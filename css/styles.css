@@ -310,3 +310,8 @@ p { margin: 0 0 1rem; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal, .js .hero__content > * { opacity: 1 !important; transform: none !important; }
 }
+
+/* ---------- Soft skills ---------- */
+.soft { margin-top: 1.4rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.3rem; }
+.soft__title { font-size: 1rem; font-weight: 500; color: #fff; margin-bottom: 1rem; letter-spacing: -.01em; }
+.soft__title::before { content: "■ "; color: var(--accent); font-size: .7em; vertical-align: .15em; }

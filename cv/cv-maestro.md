@@ -56,7 +56,7 @@ LinkedIn: https://www.linkedin.com/in/jesus-mora-5a4742163/
 **Técnico Superior en Producción de Audiovisuales y Espectáculos** · IES Néstor Almendros · Tomares (Sevilla) · 2021 – 2023
 **Técnico en Sistemas Microinformáticos y Redes (Grado Medio)** · IES Diego Angulo · Valverde del Camino (Huelva) · 2019 – 2021
 
-## Competencias técnicas
+## Competencias técnicas (Skills)
 
 (En la variante **[A]** los grupos van en este orden. En la **[IT]** el orden es Sistemas y redes, Desarrollo, IA, Edición, Cámara y Diseño.)
 
@@ -87,4 +87,4 @@ LinkedIn: https://www.linkedin.com/in/jesus-mora-5a4742163/
 
 - Disponibilidad inmediata, compatible con mis estudios (solo tengo clase los jueves de 12:00 a 20:00 h).
 - Carnet de conducir B. Disponibilidad para desplazarme a Huelva y Sevilla.
-- Competencias personales: trabajo en equipo, resolución de problemas, capacidad de aprendizaje y creatividad.
+- Soft skills (competencias personales): trabajo en equipo, resolución de problemas, capacidad de aprendizaje y creatividad.

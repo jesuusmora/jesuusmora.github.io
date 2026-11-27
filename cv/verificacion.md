@@ -21,8 +21,8 @@ Jesús Mora Pérez de León Operador de Cámara y Editor de Vídeo · Técnico S
 
 | DOCX | Título | Autor | Heading 1 | Heading 2 | Prohibidos |
 |---|---|---|---|---|---|
-| CV_Jesus_Mora_Perez_de_Leon_Audiovisual.docx | CV Jesús Mora Pérez de León – Audiovisual | Jesús Mora Pérez de León | ✅ 7 (Perfil profesional, Experiencia, Formación, Competencias técnicas, Proyectos, Idiomas, Información adicional) | 10 | ✅ ninguno |
-| CV_Jesus_Mora_Perez_de_Leon_IT.docx | CV Jesús Mora Pérez de León – Soporte técnico IT | Jesús Mora Pérez de León | ✅ 7 (Perfil profesional, Experiencia, Formación, Competencias técnicas, Proyectos, Idiomas, Información adicional) | 10 | ✅ ninguno |
+| CV_Jesus_Mora_Perez_de_Leon_Audiovisual.docx | CV Jesús Mora Pérez de León – Audiovisual | Jesús Mora Pérez de León | ✅ 7 (Perfil profesional, Experiencia, Formación, Competencias técnicas (Skills), Proyectos, Idiomas, Información adicional) | 10 | ✅ ninguno |
+| CV_Jesus_Mora_Perez_de_Leon_IT.docx | CV Jesús Mora Pérez de León – Soporte técnico IT | Jesús Mora Pérez de León | ✅ 7 (Perfil profesional, Experiencia, Formación, Competencias técnicas (Skills), Proyectos, Idiomas, Información adicional) | 10 | ✅ ninguno |
 
 ## 3. Palabras clave
 

@@ -186,7 +186,7 @@ IDIOMAS = ["Español: nativo", "Inglés: básico (A2), preparando el B2"]
 ADICIONAL = [
     "Disponibilidad inmediata, compatible con mis estudios (solo tengo clase los jueves de 12:00 a 20:00 h).",
     "Carnet de conducir B. Disponibilidad para desplazarme a Huelva y Sevilla.",
-    "Competencias personales: trabajo en equipo, resolución de problemas, capacidad de aprendizaje y creatividad.",
+    "Soft skills (competencias personales): trabajo en equipo, resolución de problemas, capacidad de aprendizaje y creatividad.",
 ]
 
 

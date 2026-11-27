@@ -18,10 +18,10 @@ ROOT = Path(__file__).resolve().parent.parent
 CV = ROOT / "cv"
 BASE = "CV_Jesus_Mora_Perez_de_Leon"
 
-SECCIONES = ["Perfil profesional", "Experiencia", "Formación", "Competencias técnicas",
+SECCIONES = ["Perfil profesional", "Experiencia", "Formación", "Competencias técnicas (Skills)",
              "Proyectos", "Idiomas", "Información adicional"]
 OBLIGATORIOS = [D.NOMBRE, D.EMAIL, "663 251 309", "Zalamea la Real", D.WEB_PORTFOLIO, D.DRIVE, D.PIXELSBERRY]
-PROHIBIDOS = ["hostel", "camarer", "junior", "nacimiento", "26/06/2003", "CONFIRMAR", "Certificado de notas"]
+PROHIBIDOS = ["hostel", "camarer", "junior", "proactiv", "nacimiento", "26/06/2003", "CONFIRMAR", "Certificado de notas"]
 
 # palabra clave -> regex (insensible a mayúsculas)
 KW_A = {
